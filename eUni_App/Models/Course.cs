@@ -22,14 +22,6 @@ namespace eUni_App.Models
         [StringLength(25)]
         public string? EducationLevel { get; set; }
 
-        [ForeignKey("FirstTeacher")]
-        public int? FirstTeacherId { get; set; }
-        public Teacher? FirstTeacher { get; set; }
-
-        [ForeignKey("SecondTeacher")]
-        public int? SecondTeacherId { get; set; }
-        public Teacher? SecondTeacher { get; set; }
-
         public ICollection<Enrollment>? Enrollments { get; set; }
     }
 }
